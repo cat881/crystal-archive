@@ -1,4 +1,4 @@
-# Crystal Archive / 晶振图片
+# Crystal Archive
 
 Photos of Chinese quartz crystal units (frequency components), 73 files, grouped by type prefix.
 
@@ -10,9 +10,12 @@ BW1, BW3, BX1, BX3, BX6, BZ1. Two extra folders:
 - `不明` — type prefix not identified yet
 - `数字` — prefix is a number (e.g. 001, 002, 005, 101)
 
+There are also a few empty folders (BA3, BA5, BA12, BA14, BC1, BD5, BX7, BY2),
+kept because their pieces may turn up later.
+
 ## File name format
 
-`型号_prefix_频率_kind_number.jpg`
+`TYPE_FREQ_DATE.jpg`
 
 Examples:
 
@@ -29,3 +32,11 @@ are the original marks and must not be edited.
 
 All photos are copied as-is; no EXIF was added. If you recognize a type in
 `不明`, open an issue with the file name and the type.
+
+## License
+
+CC0 1.0 Public Domain Dedication.
+The photos are of tubes sold on the open market; rights on the trade marks and
+the photographed devices remain with their owners.
+
+[中文版](README.zh-CN.md)
